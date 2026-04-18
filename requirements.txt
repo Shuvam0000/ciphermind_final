@@ -1,0 +1,18 @@
+torch>=2.0.0
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+tqdm>=4.65.0
+scipy>=1.11.0
+
+# Optional: for real AES/DES/Blowfish in dataset generation
+pycryptodome>=3.18.0
+
+# Optional: for SHAP explanations
+# shap>=0.43.0
+
+# Optional: for notebook exploration
+# jupyter>=1.0.0
+# ipykernel>=6.0.0
